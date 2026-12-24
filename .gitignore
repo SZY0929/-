@@ -23,6 +23,9 @@ ENV/
 Thumbs.db
 Desktop.ini
 
+# WorkBuddy local agent state (memory, automation logs)
+.workbuddy/
+
 # Test and tooling caches
 .coverage
 .pytest_cache/
